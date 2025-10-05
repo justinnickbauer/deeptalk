@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light dark;
+    font-feature-settings: 'kern';
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-transparent text-slate-900 dark:text-slate-100 font-sans antialiased m-0;
+    min-height: 100vh;
+  }
+
+  button:focus-visible,
+  a:focus-visible {
+    @apply outline-none ring-4 ring-offset-2 ring-primary-500 ring-offset-surface-50 dark:ring-offset-surface-900;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
